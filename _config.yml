@@ -33,7 +33,7 @@ author:
   #email            : "none@example.org" 
 
 # Publication Category - The following the list of publication categories and their headings
-prueba_category:
+publication_category:
   books:
     title: 'Books'
   manuscripts:
