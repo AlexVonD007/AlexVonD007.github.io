@@ -24,10 +24,10 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Alejandro De La Torre Rentería"
+  name             : "Alejandro De La Torre Renteria"
   pronouns         : # example: "she/her"  
   bio              : "Un pelao apasionado por cocinar"
-  location         : "Tu corazón bb"
+  location         : "Tu corazon bb"
   #employer         : ""
   #uri              : # URL
   #email            : "none@example.org" 
