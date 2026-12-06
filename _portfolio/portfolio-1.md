@@ -4,4 +4,4 @@ excerpt: '[![15 trucos para el meal prep](https://img.youtube.com/vi/XrtCft77RBU
 collection: portfolio
 ---
 
-This is an item in your portfolio. It can be have images or nice text. If you name the file .md, it will be parsed as markdown. If you name the file .html, it will be parsed as HTML. 
+Ese es un video de un canal de cocina que me gusta, que a veces sube tips; créanme que son buenos muchos de los consejos que sé gracias a ese canal.
