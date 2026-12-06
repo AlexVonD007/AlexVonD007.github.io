@@ -2,7 +2,7 @@
 title: "Salsa de mani"
 collection: publications
 category: salsas
-permalink: /publication/2009-10-01-paper-title-number-1
+permalink: /salsas/salsa-de-mani
 excerpt: 'Salsa cremosa para acompañar carnes.'
 date: 2009-10-01
 # venue: 'Journal 1'
