@@ -1,6 +1,6 @@
 ---
 title: "Consejos para el meal prep"
-excerpt: "<a href='https://www.youtube.com/watch?v=XrtCft77RBU' target='_blank'><img src='https://img.youtube.com/vi/XrtCft77RBU/hqdefault.jpg'></a>"
+excerpt: '![15 trucos para el meal prep](https://www.youtube.com/watch?v=XrtCft77RBU)'
 collection: portfolio
 ---
 
